@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khaled Walid Abdelhay, Front-End Developer. HTML, CSS, JavaScript, TypeScript and React.">
+    <title>Khaled Walid | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+    <a class="logo" href="#home">Khaled<span>.</span></a>
+    <div class="nav-right">
+        <button class="theme-btn" id="themeBtn" aria-label="Change color theme" title="Change color"></button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <nav>
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#freelance">Freelance</a></li>
+            <li><a class="nav-cta" href="#contact">Hire me</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- Home -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <div class="identity">
+            <div>
+                <p class="ar-name">خالد وليد عبد الحي</p>
+                <p class="ar-role">Front-End</p>
+            </div>
+        </div>
+        <p class="status"><i></i> Available for freelance work</p>
+        <h1 class="split">Khaled</h1>
+        <h2>I build websites that make small businesses look big.</h2>
+        <p class="lead">I'm a Front-End Developer focused on clean code, fast pages, and designs that feel great on every screen, from a small phone to a wide desktop.</p>
+        <p class="lead">I work with HTML, CSS, Bootstrap, JavaScript, TypeScript and React, and I use Git and GitHub to keep every project organized.</p>
+        <div class="buttons">
+            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn ghost" href="#contact">Get a quote</a>
+        </div>
+    </div>
+    <div class="hero-photo">
+            <div class="photo-frame">
+                <span class="photo-fallback">K</span>
+                <img src="me.jpg" alt="Khaled Walid Abdelhay" onerror="this.remove()">
+            </div>
+    </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+    <div class="track">
+        <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>GitHub</span>
+        <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>GitHub</span>
+    </div>
+</div>
+
+<!-- About -->
+<section id="about" class="section">
+    <h2 class="title split">About me</h2>
+    <div class="about-grid">
+        <div class="about-text">
+            <p>Hi, I'm Khaled Walid Abdelhay, a Front-End Developer who loves turning an idea into a website people enjoy using. I started with HTML and CSS, then moved on to JavaScript, and today I'm building with TypeScript and React.</p>
+            <p>I care about the small details that clients and visitors notice: spacing that breathes, buttons that respond, pages that load quickly, and layouts that never break on a phone.</p>
+            <p>I learn by building. Every project teaches me something new, and I write down what I learn so the next one is better. My goal is to grow into a professional developer who delivers work clients are proud to show.</p>
+            <ul class="values">
+                <li><b>Clean code</b>Readable and organized, so it is easy to change later.</li>
+                <li><b>Fast pages</b>Light files and smart loading, so visitors never wait.</li>
+                <li><b>Clear communication</b>You always know where the project stands.</li>
+            </ul>
+            <div class="edu">
+                <b>Education</b>
+                <p>Graduate of the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong>, Front-End scholarship, React Front-End Web Developer track.</p>
+            </div>
+        </div>
+        <ul class="stats">
+            <li><strong data-count="3">0</strong><span>Nafezly orders done</span></li>
+            <li><strong data-count="7">0</strong><span>technologies used</span></li>
+            <li><strong data-count="3">0</strong><span>live projects online</span></li>
+        </ul>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section">
+    <h2 class="title split">What I can build for you</h2>
+    <div class="services">
+        <article><h3>Landing pages</h3><p>One focused page that explains your offer and pushes visitors to call, message, or buy. Perfect for a launch or an ad campaign.</p></article>
+        <article><h3>Business websites</h3><p>A complete multi-page site for your shop, clinic, or studio, with your services, prices, and contact details in one place.</p></article>
+        <article><h3>React web apps</h3><p>Interactive pages such as dashboards, booking forms, and product filters, built with React and JavaScript.</p></article>
+        <article><h3>Redesigns</h3><p>Your old site made faster, cleaner, and easier to use on mobile, while keeping your brand and your content.</p></article>
+    </div>
+
+    <h3 class="sub">How I work</h3>
+    <ol class="steps">
+        <li><b>Talk</b>We discuss your goals, your audience, and what the site must do.</li>
+        <li><b>Design</b>I plan the layout and colors and share it before writing code.</li>
+        <li><b>Build</b>I code the site, test it on real screens, and send you updates.</li>
+        <li><b>Launch</b>I publish it, fix any last details, and stay available after.</li>
+    </ol>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <h2 class="title split">Skills</h2>
+    <ul class="skills">
+        <li><h3>HTML</h3><em>Strong</em><p>Semantic, accessible structure with forms, media, and SEO basics.</p></li>
+        <li><h3>CSS</h3><em>Strong</em><p>Flexbox, Grid, animations, and responsive layouts that fit any screen.</p></li>
+        <li><h3>Bootstrap</h3><em>Strong</em><p>Fast, consistent layouts with its grid, components, and utilities.</p></li>
+        <li><h3>JavaScript</h3><em>Comfortable</em><p>DOM, events, fetch, and the logic that makes pages interactive.</p></li>
+        <li><h3>TypeScript</h3><em>Learning</em><p>Typed JavaScript that catches mistakes before the site goes live.</p></li>
+        <li><h3>React</h3><em>Learning</em><p>Reusable components and state for bigger, faster interfaces.</p></li>
+        <li><h3>GitHub</h3><em>Comfortable</em><p>Git commits, branches, and hosting my projects and code online.</p></li>
+    </ul>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+    <h2 class="title split">Selected projects</h2>
+    <div class="projects">
+        <article class="project">
+            <div class="thumb"><img src="images/navbar.jpg" alt="Responsive Navbar screenshot" loading="lazy"></div>
+            <div class="project-body">
+                <span class="gig-tag">Nafezly order · $14</span>
+                <h3>Responsive Navbar</h3>
+                <p>A modern navigation bar for a business website, built for a real client. It shows the logo and main links, highlights the active page, and turns into a hamburger menu on phones.</p>
+                <ul class="mini"><li>Hover effects and active link</li><li>Hamburger menu that opens and closes</li><li>Works on desktop and mobile</li></ul>
+                <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="links"><a href="https://khaled29859-stack.github.io/Responsive-Navbar/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/khaled29859-stack/Responsive-Navbar" target="_blank" rel="noopener">Source code</a></div>
+            </div>
+        </article>
+
+        <article class="project">
+            <div class="thumb"><img src="images/login.jpg" alt="Login Page screenshot" loading="lazy"></div>
+            <div class="project-body">
+                <span class="gig-tag">Nafezly order · $11</span>
+                <h3>Login Page</h3>
+                <p>A clean sign-in page with an email field, a password field, and a clear Sign In button. Built to be simple, friendly, and easy to use on any device.</p>
+                <ul class="mini"><li>Show and hide password</li><li>Validation: empty fields are blocked</li><li>Responsive on desktop and mobile</li></ul>
+                <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <div class="links"><a href="https://khaled29859-stack.github.io/Login-Page/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/khaled29859-stack/Login-Page" target="_blank" rel="noopener">Source code</a></div>
+            </div>
+        </article>
+
+        <article class="project">
+            <div class="thumb"><img src="images/daily-tasks.jpg" alt="Daily Tasks App screenshot" loading="lazy"></div>
+            <div class="project-body">
+                <span class="gig-tag">Nafezly order · $10</span>
+                <h3>Daily Tasks App</h3>
+                <p>A web app that helps people organize their day. Add tasks, mark them as done, delete them, and filter by All, Active, or Completed, with live counters at the top.</p>
+                <ul class="mini"><li>Add, complete, and delete tasks</li><li>Empty tasks are not allowed</li><li>Tasks stay saved after refresh (LocalStorage)</li></ul>
+                <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>LocalStorage</li></ul>
+                <div class="links"><a href="https://khaled29859-stack.github.io/Daily-Tasks/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/khaled29859-stack/Daily-Tasks" target="_blank" rel="noopener">Source code</a></div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Freelance -->
+<section id="freelance" class="section">
+    <h2 class="title split">Freelance work</h2>
+    <div class="free-grid">
+        <div class="free-text">
+            <p class="lead">I don't only build practice projects. I took real orders from a real client on <b>Nafezly</b>, delivered all of them, and got paid through the platform.</p>
+            <ul class="stats row">
+                <li><strong data-count="3">0</strong><span>completed orders</span></li>
+                <li><strong data-count="3">0</strong><span>live projects</span></li>
+            </ul>
+            <p class="lead">All three gigs were also reviewed and <b>approved</b> by the Digital Egypt Pioneers Initiative (DEPI), as you can see in the screenshot.</p>
+            <a class="btn primary" href="https://nafezly.com/u/khalooda1" target="_blank" rel="noopener">View my Nafezly profile</a>
+        </div>
+        <figure class="proof">
+            <img src="images/depi-approved.jpg" alt="DEPI dashboard showing three approved gigs" loading="lazy">
+            <figcaption>My DEPI dashboard: Responsive Navbar, Login Page, and Daily Tasks, all approved.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact">
+    <div class="contact-box">
+        <h2 class="title split">Have a project in mind?</h2>
+        <p class="lead">Tell me what you need, even if it's just a rough idea. I'll reply within a day with suggestions, a timeline, and a fair price. I work remotely with clients anywhere.</p>
+        <form id="contactForm">
+            <label>Name<input type="text" name="name" required autocomplete="name"></label>
+            <label>Message<textarea name="message" rows="4" required placeholder="Tell me about your business and the website you need"></textarea></label>
+            <button class="btn primary" type="submit">Send message</button>
+        </form>
+        <ul class="social">
+            <li><a href="mailto:your@email.com">your@email.com</a></li>
+            <li><a href="https://github.com/khaled29859-stack" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://nafezly.com/u/khalooda1" target="_blank" rel="noopener">Nafezly</a></li>
+            <li><a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+    </div>
+</section>
+
+</main>
+
+<footer>© <span id="year"></span> Khaled Walid Abdelhay. Built by hand with HTML, CSS and JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
